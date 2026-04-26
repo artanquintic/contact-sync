@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "skills": {
+    "wds-docs": {
+      "source": "wix/skills",
+      "sourceType": "github",
+      "computedHash": "ac28cdc5de6412447e72b92b29af4f7d30f60fc7d8bb59ff3c7789398d3d0f66"
+    },
+    "wix-app": {
+      "source": "wix/skills",
+      "sourceType": "github",
+      "computedHash": "1f4e43314f6bae9f463a9eb5afa7948cb7dafc2f6a96bd05a832425639cfb1d4"
+    },
+    "wix-manage": {
+      "source": "wix/skills",
+      "sourceType": "github",
+      "computedHash": "461ec25af41175acc6730f80a8a83521a4897a88e5ee21ae3d1427da86187480"
+    }
+  }
+}
