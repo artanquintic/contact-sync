@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+  <head><title>Connecting...</title></head>
+  <body>
+    <p>Authorization complete. You may close this window.</p>
+    <script>
+      const params = new URLSearchParams(window.location.search);
+      const code = params.get('code');
+      const state = params.get('state');
+      if (window.opener && code && state) {
+        window.opener.postMessage({ code, state }, window.location.origin);
+        window.close();
+      }
+    </script>
+  </body>
+</html>
